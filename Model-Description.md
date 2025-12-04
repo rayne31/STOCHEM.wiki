@@ -18,7 +18,7 @@ P is pressure of an air parcel; Ps is surface pressure; P0 is a reference pressu
 
 <img width="830" height="282" alt="Screenshot 2025-12-04 at 14 45 18" src="https://github.com/user-attachments/assets/75f3ca5e-9407-49e9-b5d5-e4421ade251b" />
 
-A table of A values for the 9 output levels and corresponding pressures/heights is used (from Cooke et al.).
+Table 1: A values for the 9 output levels and corresponding pressures/heights is used (from Cooke et al.).
 
 Hybrid vertical coordinates, first described by Simmons and Burridge, are also used in the Met Office Unified Model. Their advantages include “terrain-following” capability, helping avoid layer intersections with terrain and improving realism. Disadvantages arise when modelling at high spatial resolution because hydrostatic balance is assumed.
 
@@ -58,7 +58,58 @@ where F is radiative flux, σ is cross-section, φ is quantum yield.
 
 Emissions are applied during the 5-minute chemistry timestep; if no parcel is present in the relevant Eulerian cell, emissions are stored for the next timestep.
 
-Surface emissions (from oceans, soil, anthropogenic sources, biomass burning) are distributed using 5° × 5° source maps. Many emissions derive from the 1998 POET inventory.
+Surface emissions (from oceans, soil, anthropogenic sources, biomass burning) are distributed using 5° × 5° source maps. Anthropogenic emissions are extracted, where available, from CAMS v6 for the year 2022 ([download link](https://eccad.sedoo.fr/#/data)). Data is filtered to remove the influence of agricultural soil which is included as part of the soil term. For NOx, aircraft emissions excluded from this term as are dealt with elsewhere in the model. Emissions not available from CAMS were taken from references as follows:
+
+* Hydrogen - [Paulot, 2021](https://www.sciencedirect.com/science/article/pii/S0360319921001804)
+* Acetaldehyde - [Millet, 2009](https://acp.copernicus.org/preprints/9/24225/2009/acpd-9-24225-2009.pdf)
+* Butane - 'all butanes' in CAMS v6
+* Methanol - 50% of total alcohol emissions in CAMS v6
+* Acetone - [Fischer, 2012](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2011GL050086)
+* A-pinene - 2:1 split of 'Monoterpenes' in CAMS v6 (A-pinene: B-pinene)
+* B-pinene - 2:1 split of 'Monoterpenes' in CAMS v6 (A-pinene: B-pinene)
+* Formic Acid - [Paulot, 2011](https://acp.copernicus.org/articles/11/1989/2011/acp-11-1989-2011.pdf)
+* Acetic Acid - [Paulot, 2011](https://acp.copernicus.org/articles/11/1989/2011/acp-11-1989-2011.pdf)
+* Ethanol - [Kirstine, 2012](https://acp.copernicus.org/articles/12/545/2012/acp-12-545-2012.pdf)
+* MEK - GEOS-Chem
+* Propionaldehyde - 1/3 of 'other aldehydes group' in CAMS v6
+* T-butene - 'other alkenes' group in CAMS v6
+* Methyl Brommide - [Saltzmann, 2022](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2021JD035567)
+* Emitted Organic Aerosol - 'OC' in CAMS v6
+
+Biomass Burning emissions were taken from GFED4-0.25-2021 ([download link](https://eccad.sedoo.fr/#/data)) where available. Otherwise, emissions were taken as followed:
+
+* Nitrogen Oxides - taken from GFED4-0.25-2018 as 2021 data not available
+* Formaldehyde - taken from GFED4-0.25-2018 as 2021 data not available
+* Butane - 'butanes and higher alkanes' from GFED4-0.25-2021 
+* Propene - [Kaiser, 2012](https://bg.copernicus.org/articles/9/527/2012/bg-9-527-2012.pdf)
+* Toluene - 'toluene-lumped' in GFED4-0.25-2021
+* A-pinene - 2:1 split of 'Monoterpenes' in GFED4-0.25-2021 (A-pinene: B-pinene)
+* B-pinene - 2:1 split of 'Monoterpenes' in GFED4-0.25-2021 (A-pinene: B-pinene)
+* Formic Acid - [Paulot, 2011](https://acp.copernicus.org/articles/11/1989/2011/acp-11-1989-2011.pdf)
+* Acetic Acid - [Paulot, 2011](https://acp.copernicus.org/articles/11/1989/2011/acp-11-1989-2011.pdf)
+* MEK - 'other ketones' in GFED4-0.25-2021
+* T-butene - 'butene and higher alkenes' group in GFED4-0.25-2021
+* Methyl Bromide - [Andreae, 2019](https://acp.copernicus.org/articles/19/8523/2019/)
+* Emitted Organic Aerosol - 'OC' in GFED4-0.25-2021
+
+Vegetation emissions were taken from MEGAN where available. Methane, Ethane, Butane, Propane, Toluene and Methyl Bromide which were all take from CAMS-GLOB-BIO (2022)
+
+Soil emissions were taken from EDGAR 2022 (anthro) where available ([download link](https://eccad.sedoo.fr/#/data)). For Hydrogen they were taken from [Paulot, 2021](https://www.sciencedirect.com/science/article/pii/S0360319921001804) and from [Paulot, 2011](https://acp.copernicus.org/articles/11/1989/2011/acp-11-1989-2011.pdf) for Formic and Acetic Acid 
+
+Ocean emissions were taken from Oce-RETRO2000 where available ([download link](https://eccad.sedoo.fr/#/data)). Emissions not available from Oce-RETRO2000 were taken from references as follows:
+
+* Methane
+* Hydrogen
+
+
+<img width="1035" height="856" alt="Screenshot 2025-12-04 at 16 32 13" src="https://github.com/user-attachments/assets/985f34c9-0048-4ec0-8bb6-8216c7ebea70" />
+Table 2: Surface Emissions utilised for Modern Day scenarios
+
+
+
+<img width="1015" height="847" alt="Screenshot 2025-12-04 at 16 32 49" src="https://github.com/user-attachments/assets/60acbd08-4839-4496-9d71-e3f68c31bcf3" />
+
+Table 3: Surface Emissions utilised for Pre-Industrial scenarios
 
 Because the model top is at ~100 hPa, stratospheric ozone production is parameterised by adding a net ozone flux across the upper boundary using fields from Li and Shine. No ozone loss flux to the stratosphere is included.
 
