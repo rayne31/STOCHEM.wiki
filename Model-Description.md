@@ -1,4 +1,5 @@
 # STOCHEM-CRI Model Description
+Last updated: 4th December 2025
 ## STOCHEM-CRI
 ## Background
 
