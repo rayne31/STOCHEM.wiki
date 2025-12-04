@@ -98,14 +98,22 @@ Soil emissions were taken from EDGAR 2022 (anthro) where available ([download li
 
 Ocean emissions were taken from Oce-RETRO2000 where available ([download link](https://eccad.sedoo.fr/#/data)). Emissions not available from Oce-RETRO2000 were taken from references as follows:
 
-* Methane
-* Hydrogen
+* Methane - maximum of range given in [Weber, 2019](https://www.nature.com/articles/s41467-019-12541-7)
+* Hydrogen - [Paulot, 2021](https://www.sciencedirect.com/science/article/pii/S0360319921001804) 
+* Acetaldehyde - [Wang, 2019](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019GL082034)
+* Butane - 'butanes' in Oce-RETRO2000
+* Methanol - [Bates, 2021](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2020JD033439)
+* Isoprene - [Arnold, 2019](https://acp.copernicus.org/articles/9/1253/2009/)
+* Dimethyl Sulphide - from CAMS-GLOB-OCE v4.1 (2022)
+* Methyl Bromide - [Saltzmann, 2022](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2021JD035567)
+* Ammonia - [Sutton, 2013](https://royalsocietypublishing.org/rstb/article/368/1621/20130166/22181/Towards-a-climate-dependent-paradigm-of-ammonia)
 
 
 <img width="1035" height="856" alt="Screenshot 2025-12-04 at 16 32 13" src="https://github.com/user-attachments/assets/985f34c9-0048-4ec0-8bb6-8216c7ebea70" />
 Table 2: Surface Emissions utilised for Modern Day scenarios
 
 
+A 'pre-industrial' emission scenario has also been developed. For this scenario, all anthropogenic emissions are assumed to be 0 and all soil, vegetation and ocean emissions are taken to be unchanged. Biomass burning emissions were taken from PI_ACCMIP where available and PI_FIREMIP where they were not. Emissions taken from FIREMIP were for Hydrogen, Acetaldehyde, Propene, Methanol, Acetone, A-pinene, B-pinene and MEK.
 
 <img width="1015" height="847" alt="Screenshot 2025-12-04 at 16 32 49" src="https://github.com/user-attachments/assets/60acbd08-4839-4496-9d71-e3f68c31bcf3" />
 
