@@ -108,8 +108,40 @@ Ocean emissions were taken from Oce-RETRO2000 where available ([download link](h
 * Methyl Bromide - [Saltzmann, 2022](https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2021JD035567)
 * Ammonia - [Sutton, 2013](https://royalsocietypublishing.org/rstb/article/368/1621/20130166/22181/Towards-a-climate-dependent-paradigm-of-ammonia)
 
-
-<img width="1035" height="856" alt="Screenshot 2025-12-04 at 16 32 13" src="https://github.com/user-attachments/assets/985f34c9-0048-4ec0-8bb6-8216c7ebea70" />
+| Name | Anthro | Biomass | Veg | Soil | Oceans | Sum |
+|------|--------:|--------:|----:|-----:|--------:|----:|
+| Nitrogen Oxides | 74 | 12.1 | 0 | 6.94 | 0 | 93.04 |
+| Carbon Monoxide | 540 | 413 | 81.6 | 0 | 20 | 1054.6 |
+| Methane | 378 | 17.5 | 0.14 | 0 | 12 | 407.64 |
+| Formaldehdye | 4.38 | 4.19 | 5 | 0.03 | 0 | 13.6 |
+| Hydrogen | 14.3 | 9.57 | 0 | 3 | 6 | 32.87 |
+| Ethane | 3.93 | 4.64 | 0.28 | 0 | 0.98 | 9.83 |
+| Acetaldehyde | 2 | 3.69 | 20.7 | 0 | 34 | 60.39 |
+| Butane | 9.5 | 0.74 | 0.06 | 0 | 8.24 | 18.54 |
+| Sulfur Dioxide | 84.5 | 3.14 | 0 | 0 | 0 | 87.64 |
+| Ethene | 6.56 | 5.04 | 26.9 | 0.26 | 1.4 | 40.16 |
+| Propene | 2.77 | 2.9 | 15.8 | 0.16 | 1.52 | 23.15 |
+| Xylene | 6.43 | 0.37 | 0 | 0 | 0 | 6.8 |
+| Propane | 5.94 | 0.98 | 0.03 | 0 | 1.29 | 8.24 |
+| Methanol | 7.75 | 9.09 | 99.6 | 0 | 24 | 140.44 |
+| Acetone | 0.78 | 1.9 | 43.7 | 0 | 0 | 46.38 |
+| Isoprene | 0.13 | 0.5 | 535 | 0 | 1.9 | 537.53 |
+| Toluene | 5.71 | 1.07 | 1.24 | 0.1 | 0 | 8.12 |
+| A-Pinene | 0.16 | 1 | 108.2 | 0 | 0 | 109.36 |
+| B-Pinene | 0.08 | 0.5 | 54.1 | 0 | 0 | 54.68 |
+| Benzene | 4.13 | 2.3 | 0 | 0.07 | 0 | 6.5 |
+| Formic Acid | 2.23 | 1.46 | 3.7 | 1.76 | 0 | 9.15 |
+| Acetic Acid | 9.67 | 11.23 | 3.7 | 3.42 | 0 | 28.02 |
+| Ethanol | 6 | 0.18 | 20.7 | 0 | 0 | 26.88 |
+| Methyl Ethyl Ketone | 1.2 | 1.21 | 0 | 0 | 0 | 2.41 |
+| Propionaldehyde | 3.13 | 0 | 0 | 0 | 0 | 3.13 |
+| Ethyne | 2.8 | 1.16 | 0 | 0.13 | 0 | 4.09 |
+| t-butene | 5.21 | 1.11 | 8 | 0 | 0 | 14.32 |
+| Dimethyl sulfide | 0 | 0.01 | 0 | 0 | 38.6 | 38.61 |
+| Methyl Bromide | 0.09 | 0.03 | 0.06 | 0 | 0.01 | 0.19 |
+| Ammonia | 53.6 | 6.08 | 0 | 36.17 | 8.2 | 104.05 |
+| Emiited Organic Aerosol | 11.1 | 23.8 | 0 | 0 | 0 | 34.9 |
+| **Sum** | **1246.08** | **540.49** | **1028.51** | **52.04** | **158.14** | |
 Table 2: Surface Emissions utilised for Modern Day scenarios
 
 
